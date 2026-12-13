@@ -41,6 +41,7 @@ Le projet utilise Jira pour organiser les User Stories et suivre les Sprints.
 
 Sprint 1 : Permettre aux étudiants de découvrir les événements disponibles sur le campus et de consulter leurs informations détaillées.
 
+
 GitHub : 
 
 Le développement utilise des branches et des Pull Requests.
